@@ -4,6 +4,7 @@
 
 **VZW's**
 
+_First brainstorm_
 * Zero plastic rivers
   * plastic waste
   * something with butterfly effect
@@ -24,6 +25,22 @@
   * for children without parents who want bedtime stories
      * proven that bedtime stories are good for children
 
+_Second brainstorm_
+* KinderKankerfonds
+  * focus on children that are in the hospital
+  * bedtime stories for children in the hospital?
+* vzw ok (onze kinderen)
+  * diverse ways of helping children -> one is long-term residence for children
+     * do these children get bedtime stories?
+* duimelotje vzw
+  * a children day-care
+  * in their daily schedule sleeping is mentioned
+     * do these children get bedtime stories? is there a need?
+* de dauw
+  * revalidation or treatment center for children with autism and psychotic vulnerabilities
+  * the children stay here during the weekdays
+  * 6 - 18 years old -> might be too old for bedtime stories
+
 **what to work with**
 
 * storytelling
@@ -40,7 +57,7 @@ The app uses different characters, each with different stories, all related to s
 Troughout the story small animations are shown, towards the end of the story when the child would close their eyes only light is shown. (trough your eyelids you can still see light, this would be looked into by experimenting)
 If the child has a guardian, the guardian would be able to speak the story in.
 
-# Research process
+# Research week 1
 
 ## Why bedtime stories are important
 
