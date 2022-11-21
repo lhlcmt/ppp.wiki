@@ -1,4 +1,4 @@
-# Brainstorm process week 1
+# Brainstorm week 1
 
 ## Topics
 
