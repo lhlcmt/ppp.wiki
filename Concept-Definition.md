@@ -1,6 +1,18 @@
-#Concept + VZW Link
+# Concept + VZW Link
 
-#Characters
+`Bedtime stories app`
+A bedtime story app for children aged 2-6 years old, containing about 7 characters with their own stories. Acting like an app with different series of books, each characters has their line of stories. When starting a story a voiceover plays with text, the story itself contains micro animations. Each character has their own style, personality, colour palette etc. All stories are space, magic related.
+
+`Chosen VZW: CKG`
+
+CKG: Centrum voor kinderzorg en gezinsondersteuning.
+
+CKG is an umbrella association with different smaller VZW's underneath it (CKG Sint-clara, CKG Don Bosco, Sloeberhof). Some of these offer long-term stay for children who can't live with their parents for certain reasons. The bedtime stories would be for the youngest that stay with these organisations.
+
+This because bedtime stories are an important part of growing up as a little child, every child has it and it has several benefits.
+
+
+# Characters
 
 ## character designs
 
