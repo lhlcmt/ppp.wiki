@@ -25,7 +25,7 @@
 
 # Character designs
 
-### Colour Palettes 
+## Colour Palettes 
 Colour palette for the app (need to be sober and simple as each characters has a lot of colours):
 
 
