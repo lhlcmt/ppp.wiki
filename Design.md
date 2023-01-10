@@ -33,6 +33,37 @@ Each Character has their own colour palette:
 
 ## Character Sketches
 
+### Quinny - regular female
+`final sketch of quinny`  
+<img src="https://user-images.githubusercontent.com/91143423/211602474-e6edba15-2040-4bf7-84ae-52ca62afff6b.PNG" height="400">
+
+`different style tryout for quinny - based off of a more comic style`
+Personally not a fan but might test this out with target audience to see if there's a preference.  
+<img src="https://user-images.githubusercontent.com/91143423/211603202-5b1d45c5-521e-4356-9262-8db7941d5bec.PNG" height="400">
+
+### Lynn - child girl
+`First version of Lynn`  
+Didn't like the clothing at all.  
+<img src="https://user-images.githubusercontent.com/91143423/211604330-9e852a0d-b406-4d09-855f-0560dc92ea42.PNG" height="400">
+
+`Second version of Lynn`  
+<img src="https://user-images.githubusercontent.com/91143423/211604522-aaa16f8b-f215-484f-a603-5b4756c99a02.PNG" height="400">
+
+### Aliah - poc female
+<img src="https://user-images.githubusercontent.com/91143423/211604624-5ecbf49d-9e2f-42b9-825a-b541af43f2f5.PNG" height="400">
+
+### Jaylen - cyborg male  
+<img src="https://user-images.githubusercontent.com/91143423/211615877-f6c23242-de3b-4054-9fb6-762e4768533f.PNG" height="400">
+
+### Remius - older male  
+<img src="https://user-images.githubusercontent.com/91143423/211615949-135a1412-a634-4422-b410-0f867800ca7a.PNG" height="400">
+
+### Byron - regular male  
+<img src="https://user-images.githubusercontent.com/91143423/211616205-f0d38a4a-6b7a-4931-b1f3-af71745f86b8.PNG" height="400">
+
+### Xyler - non-binary  
+<img src="https://user-images.githubusercontent.com/91143423/211616194-034da447-af13-454b-a6eb-138112c2d266.PNG" height="400">
+
 ## Final Character Renders
 
 
