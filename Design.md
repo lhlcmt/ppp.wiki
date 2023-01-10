@@ -6,7 +6,7 @@
 * slightly manga inspired
 * each character different colour palettes
 * experiment with colour palettes
-* fantasy feel and poses
+* fantasy feel and floaty poses
 
 ## style exploration
 ### moodboards
@@ -23,6 +23,19 @@
 `galaxy - pastels - stardust`  
 <img width="600" src="https://user-images.githubusercontent.com/91143423/202906911-90c766af-13db-46f8-a2ca-f943b0e10119.png">
 
-### colour palettes 
+# Character designs
+
+### Colour Palettes 
+Colour palette for the app (need to be sober and simple as each characters has a lot of colours):
+
+
+Each Character has their own colour palette:
+
+## Character Sketches
+
+## Final Character Renders
+
+
+
 
 
