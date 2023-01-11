@@ -88,6 +88,9 @@ Before starting the UI of my app I looked into three other apps to see how they 
 - stories range from 4 to 20 mins
 - only offers 12 stories
 
+<img src="https://user-images.githubusercontent.com/91143423/211883067-e450b436-87bc-44e2-b272-46c14c2c3e26.PNG" height="300">
+<img src="https://user-images.githubusercontent.com/91143423/211883094-e1b1dc46-eef7-44cd-9e3d-9944fd3e5e80.PNG" height="300">
+
 ### Wiki Bedtime Stories
 <img src="https://user-images.githubusercontent.com/91143423/211836007-85caf67b-79df-46be-a962-a512e03581d7.jpg" height="100">
 
@@ -97,6 +100,9 @@ Before starting the UI of my app I looked into three other apps to see how they 
 - voiceover is a robotic siri like voice (not pleasant to listen to) no emotions
 - story has a summary, story and conclusion
 - option to rate the story
+<img src="https://user-images.githubusercontent.com/91143423/211883225-00ecf3b7-0ec5-4de2-a003-e0071f4a862c.PNG" height="300">
+<img src="https://user-images.githubusercontent.com/91143423/211883237-625e1dda-be9b-4f98-9993-b2d195a55ecc.PNG" height="300">
+<img src="https://user-images.githubusercontent.com/91143423/211883253-47d4cfd0-2bbd-4665-a372-7c929f5652d7.PNG" height="300">
 
 ### Nooksy :Read & Learn Together
 <img src="https://user-images.githubusercontent.com/91143423/211836001-5135c0f0-749f-4b4e-a401-5a070bac699d.jpg" height="100">
