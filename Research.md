@@ -72,3 +72,47 @@ If the child has a guardian, the guardian would be able to speak the story in.
 * can teach values to children
 * can enhance their creativity
 * can help them wind down
+
+## Other apps
+
+Before starting the UI of my app I looked into three other apps to see how they approached it.
+
+### Bedtime stories and Melodies
+<img src="https://user-images.githubusercontent.com/91143423/211835991-48afc754-ed38-4774-9e25-2fd01415eb46.jpg" height="100">
+
+- has a short introduction of the app (two slides)
+- no homepage
+- has a story page, a melodies page, and settings page
+- doesnt use visuals, just plays the story being read
+- can't skip forward or go back, just pause and adjust volume
+- stories range from 4 to 20 mins
+- only offers 12 stories
+
+### Wiki Bedtime Stories
+<img src="https://user-images.githubusercontent.com/91143423/211836007-85caf67b-79df-46be-a962-a512e03581d7.jpg" height="100">
+
+- has a homepage, stories page, contribute page and about us page
+- confusing homepage
+- can only read or listen to story
+- voiceover is a robotic siri like voice (not pleasant to listen to) no emotions
+- story has a summary, story and conclusion
+- option to rate the story
+
+### Nooksy :Read & Learn Together
+<img src="https://user-images.githubusercontent.com/91143423/211836001-5135c0f0-749f-4b4e-a401-5a070bac699d.jpg" height="100">
+
+- has a lot of features
+- has a reading room where you go trough a tutorial first to understand everything
+- has the book shown with text
+- has reading tips on how to keep the child engaged
+- you can call someone else while reading the story, for parents who aren't with their children?
+- need to make an account
+- can only be used by parents, not just the child on their own
+- has a new book everyday
+
+### Conclusion
+
+- Some apps use visuals, none use animations
+- some would need parental aid to use the app, no way a child could use it on their own
+- stories are all separate, no series
+
