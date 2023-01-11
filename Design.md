@@ -54,15 +54,19 @@ Didn't like the clothing at all.
 
 ### Jaylen - cyborg male  
 <img src="https://user-images.githubusercontent.com/91143423/211615877-f6c23242-de3b-4054-9fb6-762e4768533f.PNG" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/211822942-27dc28e0-a5fa-4095-99ef-c10441a0a60e.png" height="400">
 
 ### Remius - older male  
 <img src="https://user-images.githubusercontent.com/91143423/211615949-135a1412-a634-4422-b410-0f867800ca7a.PNG" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/211823016-459b550f-011d-42eb-a2c3-cab5b1e46b82.png" height="400">
 
 ### Byron - regular male  
 <img src="https://user-images.githubusercontent.com/91143423/211616205-f0d38a4a-6b7a-4931-b1f3-af71745f86b8.PNG" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/211823070-dad31172-47d4-4a13-9553-6f14806800ed.png" height="400">
 
 ### Xyler - non-binary  
 <img src="https://user-images.githubusercontent.com/91143423/211616194-034da447-af13-454b-a6eb-138112c2d266.PNG" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/211823115-5dd4f8cd-d5f8-4e3c-ac27-ed70a44f50a4.png" height="400">
 
 ## Final Character Renders
 
