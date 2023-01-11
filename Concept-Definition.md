@@ -38,3 +38,21 @@ After feedback, the characters are heavily women based. I did this as I prefer d
 * older man
 * man with a visible disability (e.g. an amputee but made cyborg to fit in the theme)
 * if theres still time -> heavier woman
+
+# Name
+
+Brainstorming names:
+
+- stardust crusaders -> might be long
+- ethereal earth -> lame
+- **nananebula**
+- nebulae -> hard to say for children
+- auranite -> hard to say for children
+- serenity sparks -> doesn't ring nicely
+- novula star (nebula + nova star) -> doesn't flow
+- **novula**
+- starlight -> boring
+- galacta -> jus't dont like it
+- lunanebula -> doesn't flow
+- vivid stars -> lame
+- **the stardust club**
