@@ -16,3 +16,6 @@
 * made weekly planning for week 1 (will do each week the weekend beforehand)
 * will look into existing stories to base it off of
 
+# 17/01 second coach meeting
+## to ask
+* the app itself in english or dutch?
