@@ -89,7 +89,32 @@ I purposely didn't go for "manly" or "girly" colours for certain characters and 
 
 ## Final Character Renders
 
+# Story
 
+## Storyline version.1
 
+- quinny discovers a nebula, also called a star nursery
+- in this nebula stars are growing and developing, theyre now baby stars
+- quinny is intrigued by these because they're sparkly and shiny
+- quinny decided she wants one for herself
+- quinny tries to get close but because the stars are hot she burns herself several times while going trough them
+- quinny manages to get the prettiest one, she catches it with her catching power so she doesn't burn herself
+  - the power makes her able to grab things from a small distance without needing to touch it, it stays captured in a lightbubble that follows her and bursts when it's not needed anymore
+- quinny feels like the star is less bright
+- she decides to ignore it and say it's her imagination
+- quinny finds a nice spot to hide it from any possible harms, (still need to think of what this exactly is)
+- over the course of the next days she notices the stars gets less and less bright
+- the star starts to get bleu spots, where it's seemingly dying
+- quinny decides she'll go ask help from remius tomorrow
+- the next day she checks up on the star, ready to take it to remius
+- when looking she notices the star stopped glowing, it's breaking apart and is completely bleu
+- she takes it to remius who says it died, he asks what happened
+- quinny tells him how she took the star because she was so amazed by it
+- remius explains to her the baby stars need to stay in the nebula as the nebula makes sure they get the right nutrients, light, etc. (look into what a star needs to form)
+- quinny decides to let go of the dead star, she waves it farewell while it crumbles into stardust and flows away into the universe
+- quinny goes back home sadly
+- her sadness quickly fades away when she sees the nebula again, sparkling at her
+- quinny decides to just admire the sparkles from afar and realizes that this is enough to please her
 
+- the end :)
 
