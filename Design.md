@@ -33,6 +33,8 @@ Each Character has their own colour palette:
 
 ## Character Sketches
 
+I went with floaty poses as the theme of the stories and app will be space/magic/ethereal so they're floating in space. For the clothes I went with light flowy clothes overal. See-trough fabric pieces, ruffles, small details and jewelry. Overal more magical - wizard like things. Not usual day to day clothing.
+
 ### Quinny - regular female
 `final sketch of quinny`  
 <img src="https://user-images.githubusercontent.com/91143423/211602474-e6edba15-2040-4bf7-84ae-52ca62afff6b.PNG" height="400">
@@ -67,6 +69,22 @@ Didn't like the clothing at all.
 ### Xyler - non-binary  
 <img src="https://user-images.githubusercontent.com/91143423/211616194-034da447-af13-454b-a6eb-138112c2d266.PNG" height="400">
 <img src="https://user-images.githubusercontent.com/91143423/211823115-5dd4f8cd-d5f8-4e3c-ac27-ed70a44f50a4.png" height="400">
+
+## Colour tests
+
+Before rendering the characters in their final design and final colours I tested out the colours. Quickly colouring them in with shadows and highlights (as these colours also mattered) but without precision or detail. I did the shadows and highlights as well as I'm trying to experiment more with combinations and colour theory in general. I also wanted to be sure that all characters went togheter nicely in terms of pose and colours.
+
+For the colours I used mainly soft colours almost past like in some cases with some harder popping colours here and there. Some characters have more dark colours some more light as I wanted to have distinctly different personas. I went for something where they did look like a group but could still be their own individual as well.
+
+I purposely didn't go for "manly" or "girly" colours for certain characters and mixed them both for all characters, I didn't want this "stereotype" to be in the illustrations.
+
+<img src="https://user-images.githubusercontent.com/91143423/212065582-ce23b345-cb20-46f7-b6e1-e2a34a338475.png" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212065589-8ba5e0ab-d498-447d-8191-55a284e6e41a.png" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212065596-d0e881ad-5322-43a6-9f85-57b06ca23ae6.png" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212065604-246e20ab-c487-47b1-8890-56ed2c6bbd00.png" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212065642-cb7973b7-1c00-4fcb-aa62-3da6ca7a5f96.png" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212065544-8471f10d-58fe-4f3d-ada6-8a9b8a11d9c6.png" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212065559-b84f2942-1aca-4c16-b2f6-30ce57400891.png" height="400">
 
 ## Final Character Renders
 
