@@ -57,7 +57,7 @@ The app uses different characters, each with different stories, all related to s
 Troughout the story small animations are shown, towards the end of the story when the child would close their eyes only light is shown. (trough your eyelids you can still see light, this would be looked into by experimenting)
 If the child has a guardian, the guardian would be able to speak the story in.
 
-# Research week 1
+# Benefits
 
 ## Why bedtime stories are important
 
@@ -73,11 +73,11 @@ If the child has a guardian, the guardian would be able to speak the story in.
 * can enhance their creativity
 * can help them wind down
 
-## Other apps
+# Other apps
 
 Before starting the UI of my app I looked into three other apps to see how they approached it.
 
-### Bedtime stories and Melodies
+## Bedtime stories and Melodies
 <img src="https://user-images.githubusercontent.com/91143423/211835991-48afc754-ed38-4774-9e25-2fd01415eb46.jpg" height="100">
 
 - has a short introduction of the app (two slides)
@@ -91,7 +91,7 @@ Before starting the UI of my app I looked into three other apps to see how they 
 <img src="https://user-images.githubusercontent.com/91143423/211883067-e450b436-87bc-44e2-b272-46c14c2c3e26.PNG" height="300">
 <img src="https://user-images.githubusercontent.com/91143423/211883094-e1b1dc46-eef7-44cd-9e3d-9944fd3e5e80.PNG" height="300">
 
-### Wiki Bedtime Stories
+## Wiki Bedtime Stories
 <img src="https://user-images.githubusercontent.com/91143423/211836007-85caf67b-79df-46be-a962-a512e03581d7.jpg" height="100">
 
 - has a homepage, stories page, contribute page and about us page
@@ -104,7 +104,7 @@ Before starting the UI of my app I looked into three other apps to see how they 
 <img src="https://user-images.githubusercontent.com/91143423/211883237-625e1dda-be9b-4f98-9993-b2d195a55ecc.PNG" height="300">
 <img src="https://user-images.githubusercontent.com/91143423/211883253-47d4cfd0-2bbd-4665-a372-7c929f5652d7.PNG" height="300">
 
-### Nooksy :Read & Learn Together
+## Nooksy :Read & Learn Together
 <img src="https://user-images.githubusercontent.com/91143423/211836001-5135c0f0-749f-4b4e-a401-5a070bac699d.jpg" height="100">
 
 - has a lot of features
@@ -116,9 +116,36 @@ Before starting the UI of my app I looked into three other apps to see how they 
 - can only be used by parents, not just the child on their own
 - has a new book everyday
 
-### Conclusion
+## Conclusion
 
 - Some apps use visuals, none use animations
 - some would need parental aid to use the app, no way a child could use it on their own
 - stories are all separate, no series
+
+# Storyline
+
+Before writing a story I needed inspiration. I don't have much experience when it comes to making a story myself.
+
+Criteria:
+- short, about 5mins
+- simple storyline
+- story can stand alone (doesn't rely on a sequence or prequel)
+- learns something simple
+- suitable for age 2 - 6
+- little to no action
+- simple use of language
+
+## Inspiration
+
+- https://www.storyberries.com/bedtime-story-bumbly-wumblys-sunshine-by-phoebe-coghlan/  
+   - learns about how you should share your optimism  
+- https://www.storyberries.com/bedtime-stories-my-friend-funny-by-jade-maitre-short-stories-for-kids-about-kindness-to-animals/  
+   - learns how you should be kind to animals and leave them alone  
+- https://www.storyberries.com/bedtime-stories-sniffles-free-books-for-kids-online/  
+   - learns about how you should stay home when you're sick  
+- https://www.storyberries.com/bedtime-stories-tigers-delicious-treats-short-stories-for-kids/  
+   - teaches about communication
+- https://www.storyberries.com/bedtime-stories-frogs-starry-wish-short-stories-for-kids/
+   - teaches about not losing motivation
+
 
