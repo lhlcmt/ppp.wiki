@@ -75,7 +75,7 @@ Didn't like the clothing at all.
 
 Before rendering the characters in their final design and final colours I tested out the colours. Quickly colouring them in with shadows and highlights (as these colours also mattered) but without precision or detail. I did the shadows and highlights as well as I'm trying to experiment more with combinations and colour theory in general. I also wanted to be sure that all characters went togheter nicely in terms of pose and colours.
 
-For the colours I used mainly soft colours almost past like in some cases with some harder popping colours here and there. Some characters have more dark colours some more light as I wanted to have distinctly different personas. I went for something where they did look like a group but could still be their own individual as well.
+For the colours I used mainly soft colours almost pastel like in some cases with some harder popping colours here and there. Some characters have more dark colours some more light as I wanted to have distinctly different personas. I went for something where they did look like a group but could still be their own individual as well.
 
 I purposely didn't go for "manly" or "girly" colours for certain characters and mixed them both for all characters, I didn't want this "stereotype" to be in the illustrations.
 
