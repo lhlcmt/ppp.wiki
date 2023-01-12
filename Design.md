@@ -29,7 +29,8 @@
 Colour palette for the app (need to be sober and simple as each characters has a lot of colours):
 
 
-Each Character has their own colour palette:
+Each Character has their own colour palette:  
+<img src="https://user-images.githubusercontent.com/91143423/212071545-8ede1c2b-b661-49a1-b6ce-0d23f28b6e39.png" height="600">
 
 ## Character Sketches
 
