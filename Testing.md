@@ -10,7 +10,7 @@ Besides the illustration style I also asked what they thought of all the charact
 
 ## Testing
 
-Child 1 - 6 years old: 
+Ilir - 6 years old: 
 - Preferred the eyes of the second style, but overal drawing of the first
 - Liked all the characters together
 - Found Xyler (non-binary person) to be too human looking
@@ -18,14 +18,20 @@ Child 1 - 6 years old:
 - Liked the colours
 - Liked the clothes for Quinny, Byron and Jaylen
 
-Child 2 - 8 years old: 
+Milan - 8 years old: 
 - Preferred the second style
 - Found the the hair from the first style too big
+- Said the characters fit together
+- Asked why one character was laying and the rest is standing
 
 Both:
 - Found Quinny to have a somewhat sad face
 
-## Notes
+## Conclusions
+- will have to adapt the design of xyler to make him look less "human" or "normal"
+- might look into making quinny have a less sad face
+- Both found the characters all together in the first style to look nice so will continue with this
+   - other reason why I'm continuing in this style is because if I had to start over I might loose too much time
 
 # Storyline Testing
 
