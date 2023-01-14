@@ -18,6 +18,9 @@ Ilir - 6 years old:
 - Liked the colours
 - Liked the clothes for Quinny, Byron and Jaylen
 
+`coloured in version Ilir made:`  
+<img width="400" src="https://user-images.githubusercontent.com/91143423/212471774-1a926da1-d8ac-4105-8904-36412ab167b8.png">
+
 Milan - 8 years old: 
 - Preferred the second style
 - Found the the hair from the first style too big
