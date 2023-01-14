@@ -119,6 +119,7 @@ The design will be kept simple as each characters already has a design/palette.
 - quinny feels like the star is less bright
 - she decides to ignore it and say it's her imagination
 - quinny finds a nice spot to hide it from any possible harms, (still need to think of what this exactly is)
+   - a glass stolp on a comet rock ( inspired from the little prince his rose)
 - over the course of the next days she notices the stars gets less and less bright
 - the star starts to get bleu spots, where it's seemingly dying
 - quinny decides she'll go ask help from remius tomorrow
@@ -133,4 +134,55 @@ The design will be kept simple as each characters already has a design/palette.
 - quinny decides to just admire the sparkles from afar and realizes that this is enough to please her
 
 - the end :)
+
+## Storyline version.2 
+
+- *intro with title of story*
+- _some frames inbetween? some kind of starting ritual_
+- Quinny wandering trough space, jumping from floatig rock to floating rock
+- she notices a nebula, the nebula glinsters in her eyes
+- she reaches for the stars in the nebula
+- *short explanation of how nebulas, aka star nurseries are where stars grow*
+- decides she wants to have one for herself
+- she flies into the nebula
+- because of the the hot stars she burns herself a few times
+- quinny finds one she likes
+- she captures it with her catching power
+- flies out of the nebula with the star
+- when shes out she notices the star seems less bright
+- she shruggs it off, thinking its her imagination
+- she puts the star under a glass dome on a floating rock for safety
+- a few days pass by
+- the star is now less bright and has bruises and cracks
+- quinny takes the star and notices it's not hot anymore either
+- worried she goes to remius (her dad) for advice because he knows more
+- she explains how she wanted one, remius looks worried
+- remius explains how stars need nebulas to grow and you can't just take one out
+- he concludes the star is dead by now
+- quinny decides to let go of the star, letting it turn into stardust
+- she goes back home sadly
+- when going home she passes the nebula again
+- she is happy again because of the sparkles
+- quinny decided to go sit on a floating rock and admire it from afar
+- she realizes this is perfect too
+- *glinster in eyes as ending ritual*
+- *goodnight message*
+
+# Storyboard
+
+Before making the still images and animations I need a storyboard to decide what scenes i exactly want, how I want them to look and what there will be said. I probably won't work with timestamps as I'll give the user two options:
+- let the story read itself with a voiceover everywhere, the story will feel more like a video as it goes to the next scenes by itself. (more for children who can't or won't read)
+- let the child read the story and click on the screen to go to the next panel (for children who can and want to read)
+
+## Rough storyboard
+
+First rough storyboard, without exact text, no colours, and no timestamps.
+
+<img src="hhttps://user-images.githubusercontent.com/91143423/212471387-7596bc2a-d775-4226-baad-a90f7220195c.PNG" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212471388-df15ef0c-e518-4b21-80dc-2e43bb6ec7b8.PNG" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212471389-b8a7025e-6b57-4091-a284-6274780b0a5e.PNG" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212471390-85d34924-ba3a-4986-bfc4-2c3444b4f845.PNG" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212471391-da685552-29f8-4511-8b4b-7be339f79f88.PNG" height="400">
+
+
 
