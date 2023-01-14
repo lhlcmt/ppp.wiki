@@ -178,11 +178,15 @@ Before making the still images and animations I need a storyboard to decide what
 
 First rough storyboard, without exact text, no colours, and no timestamps.
 
-<img src="hhttps://user-images.githubusercontent.com/91143423/212471387-7596bc2a-d775-4226-baad-a90f7220195c.PNG" height="400">
-<img src="https://user-images.githubusercontent.com/91143423/212471388-df15ef0c-e518-4b21-80dc-2e43bb6ec7b8.PNG" height="400">
-<img src="https://user-images.githubusercontent.com/91143423/212471389-b8a7025e-6b57-4091-a284-6274780b0a5e.PNG" height="400">
-<img src="https://user-images.githubusercontent.com/91143423/212471390-85d34924-ba3a-4986-bfc4-2c3444b4f845.PNG" height="400">
-<img src="https://user-images.githubusercontent.com/91143423/212471391-da685552-29f8-4511-8b4b-7be339f79f88.PNG" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212471387-7596bc2a-d775-4226-baad-a90f7220195c.PNG" height="300">  
+
+<img src="https://user-images.githubusercontent.com/91143423/212471388-df15ef0c-e518-4b21-80dc-2e43bb6ec7b8.PNG" height="300"> 
+ 
+<img src="https://user-images.githubusercontent.com/91143423/212471389-b8a7025e-6b57-4091-a284-6274780b0a5e.PNG" height="300"> 
+ 
+<img src="https://user-images.githubusercontent.com/91143423/212471390-85d34924-ba3a-4986-bfc4-2c3444b4f845.PNG" height="300"> 
+ 
+<img src="https://user-images.githubusercontent.com/91143423/212471391-da685552-29f8-4511-8b4b-7be339f79f88.PNG" height="300">  
 
 
 
