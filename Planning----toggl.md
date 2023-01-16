@@ -12,6 +12,7 @@ Detailed planning:
 <img width="600" src="https://user-images.githubusercontent.com/91143423/212322625-6545412d-31e9-4a6f-a082-1304a7eac11e.png">
 
 ## Toggl
+<img width="600" src="https://user-images.githubusercontent.com/91143423/212664897-14a7dcab-90a5-4576-982f-dbb20c5c5944.png">
 
 # Week 2
 ## Planning
