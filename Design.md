@@ -117,7 +117,7 @@ The first rough wireframe consists of:
 - homepage with characters
 - story page
 
-<img src="https://user-images.githubusercontent.com/91143423/212336116-c4cf5831-bcc0-4a86-bb45-33655abd1359.png" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212336116-c4cf5831-bcc0-4a86-bb45-33655abd1359.png">
 
 ## Finished wireframe
 
