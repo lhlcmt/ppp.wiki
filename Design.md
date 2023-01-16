@@ -99,19 +99,40 @@ I purposely didn't go for "manly" or "girly" colours for certain characters and 
 
 # App design
 
-## Rough ui of the app
-
 The app itself is simple, as it is intended for children. It will consist of:
 - a loading page
 - an intro page with animation (like flying trough clouds into the universe)
-- a character page where the child can choose what character
+- a home page where the child can choose what character
 - a stories page/character
 - an about me page/character
 - a story page(s)
 
 The design will be kept simple as each characters already has a design/palette.
 
+## Rough wireframe
+
+The first rough wireframe consists of:
+- loading page
+- intro page (animation)
+- homepage with characters
+- story page
+
 <img src="https://user-images.githubusercontent.com/91143423/212336116-c4cf5831-bcc0-4a86-bb45-33655abd1359.png" height="400">
+
+## Finished wireframe
+
+The finished wireframe has a few things added:
+- about me page 
+  - has info about the character, personality traits and (dis)likes
+  - has option to listen to the character tell about themselves -> child can also hear their voice
+- stories page
+  - has all the stories in that characters series
+  - shows how long each story is
+- settings button in the story page
+  - can choose to turn of background music
+  - can choose whether you want to read the story yourself or let it be narrated
+
+<img src="https://user-images.githubusercontent.com/91143423/212721382-30277dc2-6cea-4b11-b3ce-4519a8e5f911.png" height="400">
 
 # Story
 
@@ -147,6 +168,7 @@ The design will be kept simple as each characters already has a design/palette.
 
 - *intro with title of story*
 - _some frames inbetween? some kind of starting ritual_
+   - characters asks if child is comfy and in bed and invites
 - Quinny wandering trough space, jumping from floatig rock to floating rock
 - she notices a nebula, the nebula glinsters in her eyes
 - she reaches for the stars in the nebula
