@@ -89,6 +89,14 @@ I purposely didn't go for "manly" or "girly" colours for certain characters and 
 
 ## Final Character Renders
 
+<img src="https://user-images.githubusercontent.com/91143423/212663652-7ecfff67-5131-40f3-9e67-6703105c2d2c.png" height="500">
+<img src="https://user-images.githubusercontent.com/91143423/212663693-d2ad1f13-a76d-4e27-9ea4-433e3c3c792e.png" height="500">
+<img src="https://user-images.githubusercontent.com/91143423/212663697-50c0e95f-ec9f-445e-ae84-88d6b63024d0.png" height="500">
+<img src="https://user-images.githubusercontent.com/91143423/212663731-4d175af8-4b8c-43b8-a6ae-e967c1a080ed.png" height="500">
+<img src="https://user-images.githubusercontent.com/91143423/212663738-c169d350-88c1-4e73-ab0b-afa49004b87d.PNG" height="500">
+<img src="https://user-images.githubusercontent.com/91143423/212663752-b4178794-5c43-4989-b347-cb378f7f0cbf.png" height="500">
+<img src="https://user-images.githubusercontent.com/91143423/212663790-e3960aaf-c6ae-4862-963c-912fa8aea078.png" height="500">
+
 # App design
 
 ## Rough ui of the app
