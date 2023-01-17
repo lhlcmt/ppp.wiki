@@ -132,7 +132,18 @@ The finished wireframe has a few things added:
   - can choose to turn of background music
   - can choose whether you want to read the story yourself or let it be narrated
 
-<img src="https://user-images.githubusercontent.com/91143423/212721382-30277dc2-6cea-4b11-b3ce-4519a8e5f911.png" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/212721382-30277dc2-6cea-4b11-b3ce-4519a8e5f911.png" width="100%">
+
+### Small changes
+
+After some feedback and looking into some details again I changed two things.
+
+For the intro part, that transitions between the loading page and the homepage with the characters I want an animation. At first I was planning on making some kind of animation where you fly trough the clouds and into space. I changed this to just the loading text dissolving into stardust because of time concern. I don't know if I'll be able to make an extra animation that is complex like the one I have in mind, and I want to keep focus on the story itself.  
+<img src="https://user-images.githubusercontent.com/91143423/212941295-59af0739-6f8d-430d-b5cd-f5bad3da3124.png" height="350">
+
+In the story page I added settings so you can choose whether you want the story to be narrated or if you want to read it yourself. I want to make the app as easy as possible so little children who have little to no reading experience can use it. I changed the text buttons (read and narrate) to a visual representation.  
+<img src="https://user-images.githubusercontent.com/91143423/212941788-2549d6e2-c2b3-4fea-9597-f547d5adadd9.png" height="350">
+
 
 # Story
 
