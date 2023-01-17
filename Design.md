@@ -144,6 +144,18 @@ For the intro part, that transitions between the loading page and the homepage w
 In the story page I added settings so you can choose whether you want the story to be narrated or if you want to read it yourself. I want to make the app as easy as possible so little children who have little to no reading experience can use it. I changed the text buttons (read and narrate) to a visual representation.  
 <img src="https://user-images.githubusercontent.com/91143423/212941788-2549d6e2-c2b3-4fea-9597-f547d5adadd9.png" height="350">
 
+## Design 1
+
+The loading screen design is a purple with a warm yellow. I went with the purple background color as it's a mix from all the background colours that the characters have. For the yellow it's just a nice yellow that goes with the purple well.
+
+For the rest the colours of the app are determined by which character you chose. If you chose Quinny like here the app is gonna have the darkblue background with the yellow that she has as detail colours in her design.  
+<img src="https://user-images.githubusercontent.com/91143423/213000857-4c697858-6aee-4f96-ac4d-3c0538cce33c.png" width="100%">
+
+### Storyline display
+
+For the text display I played around a little with different designs. I discovered that I quite liked it when it looked like regular subtitles from a movie or series, but I didn't want it to look exactly like it. To me the perfect mix between these two is the text placed at the bottom like a regular subtitle but the background of the text having a blurry glass effect. (the first one)
+<img src="https://user-images.githubusercontent.com/91143423/213001047-4c7b70d4-0bbd-4837-9b15-436b9721a021.png" width="100%">
+
 
 # Story
 
