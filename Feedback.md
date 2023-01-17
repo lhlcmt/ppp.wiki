@@ -19,3 +19,18 @@
 # 17/01 second coach meeting
 ## to ask
 * the app itself in english or dutch?
+
+## given feedback
+* byron still looks very male
+   - use harsher lines, higher nosebridge, lower eyebrows, thicker neck, less defined waist
+* the style itself is very feminine, so all characters look more feminine
+* planning looks okay
+* make interface as suitable for kids as possible (so they need little parental guidance to none)
+   - use icons with a label instead of just text
+* app in dutch to fit target audience
+
+## response
+* will adapt design of byron to make him more male looking
+   - will check for remius as well
+* adapt settings in story page to make it easier to use for non-reading children
+* change app (and story) language to dutch
