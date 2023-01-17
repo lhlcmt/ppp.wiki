@@ -218,5 +218,12 @@ First rough storyboard, without exact text, no colours, and no timestamps.
  
 <img src="https://user-images.githubusercontent.com/91143423/212471391-da685552-29f8-4511-8b4b-7be339f79f88.PNG" height="300">  
 
+## Final storyboard
 
+Storyboard with animation specifications, narrator text and character dialogue.
 
+<img src="https://user-images.githubusercontent.com/91143423/212935774-e0523d35-816a-47e1-863d-1c20d9273763.png" height="400"> 
+<img src="https://user-images.githubusercontent.com/91143423/212935797-f1da0c50-4b8a-48eb-b3b0-cd813fed058c.png" height="400"> 
+<img src="https://user-images.githubusercontent.com/91143423/212935807-742a8696-193c-463b-981c-baa3f6e8346a.png" height="400"> 
+<img src="https://user-images.githubusercontent.com/91143423/212935812-b4106b10-5191-47ff-92ad-a7dcd0bb7164.png" height="400"> 
+<img src="https://user-images.githubusercontent.com/91143423/212935818-fab18613-cf3e-4e50-99f3-1571b06de662.png" height="400"> 
