@@ -60,4 +60,4 @@ Brainstorming names:
 Final Decision:
 The Stardust Club
 -> It's easy, hard to mispronounce and fits the theme of the app
--> It gives the feeling that the characters form a group together
+-> It gives the feeling that the characters form a group together and that the child is part of it
