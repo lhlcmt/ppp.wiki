@@ -157,6 +157,15 @@ For the text display I played around a little with different designs. I discover
 <img src="https://user-images.githubusercontent.com/91143423/213001047-4c7b70d4-0bbd-4837-9b15-436b9721a021.png" width="100%">
 
 
+## Character pages
+
+As mentioned earlier the colours of the app change depending on what character you selected so the story page, about page, stories page and homepage will look different. Each one is worked out and has their own stories and biography:
+
+<img src="https://user-images.githubusercontent.com/91143423/213186800-b933076f-e795-4987-b343-50f5eeff9f03.png" width="100%">
+<img src="https://user-images.githubusercontent.com/91143423/213186814-e2abaaf6-9721-4ef4-a0d8-f3d491289ffd.png" width="100%">
+<img src="https://user-images.githubusercontent.com/91143423/213186823-69f7f756-2d68-4467-80f2-925bd43156f0.png" width="100%">
+<img src="https://user-images.githubusercontent.com/91143423/213186828-593198d9-ac2d-40d8-85c5-861590adb567.png" width="100%">
+
 # Story
 
 ## Storyline version.1
