@@ -1,4 +1,4 @@
-# Kind of animation
+# Specifications
 
 In this project I want to use a mix of cell-animation, motion design purely done in after effects and still images. I want the story to still feel like a picturebook but with small animations. I don't want it to feel like it's a video or animation you're watching.
 
@@ -7,12 +7,22 @@ In this project I want to use a mix of cell-animation, motion design purely done
 When going trough the story animations that don't loop will reoccur. I had to choose between whether I wanted to keep the image still after the animation played or keep the animated kind of feel (looping trough the last few frames to make it seem like its moving still)
 
 `Animated`  
-<img src="https://user-images.githubusercontent.com/91143423/213452693-ca9e450d-f14e-4200-9475-8852d216ed65.gif" height="600">
+<img src="https://user-images.githubusercontent.com/91143423/213452693-ca9e450d-f14e-4200-9475-8852d216ed65.gif" height="400">
 
 `Still`  
-<img src="https://user-images.githubusercontent.com/91143423/213452701-ded8d81e-fc96-4e1e-aa01-01f190396a7d.gif" height="600">
+<img src="https://user-images.githubusercontent.com/91143423/213452701-ded8d81e-fc96-4e1e-aa01-01f190396a7d.gif" height="400">
 
 After comparing the two I decided I preferred the one where the animation kept going. It gives a nive feel to it and otherwise would stop too abruptly.
+
+## Creating depth
+
+In my storyboard I did my best to create many interesting scenes and points of view. When further working out I thought about ways to create depth and make it more interesting visually. One of those which I ended up really liking the result from is using blurring to create depth. The closer an object is the more blurred it is. It's a subtle effect but I personally find it to make a big difference.
+
+<img src="https://user-images.githubusercontent.com/91143423/213528083-c6512a66-947f-436a-9fe3-6853c26e9a9d.gif" height="400">
+
+
+
+
 
 
 
