@@ -4,7 +4,7 @@ In this project I want to use a mix of cell-animation, motion design purely done
 
 ## Rotoscoping
 
-I knew about rotoscoping and I had tried it a little before but never to make a finished animation. For this project, also because it made me safe time I decided to put it to use. I took a video of myself as a reference and put this into procreate who separates it into frames automatically. Then I took out every second frame to lower the frame rate and drew over my own hand. This gave the animation a very natural and true to reality look.
+I knew about rotoscoping and I had tried it a little before but never to make a finished animation. For this project, also because it made me save time I decided to put it to use. I took a video of myself as a reference and put this into procreate who separates it into frames automatically. Then I took out every second frame to lower the frame rate and drew over my own hand. This gave the animation a very natural and true to reality look.
 
 (My mom even recognized my hand without seeing the original footage because of the movement :P )
 
