@@ -1,0 +1,18 @@
+# Kind of animation
+
+In this project I want to use a mix of cell-animation, motion design purely done in after effects and still images. I want the story to still feel like a picturebook but with small animations. I don't want it to feel like it's a video or animation you're watching.
+
+## Animated or Smooth
+
+When going trough the story animations that don't loop will reoccur. I had to choose between whether I wanted to keep the image still after the animation played or keep the animated kind of feel (looping trough the last few frames to make it seem like its moving still)
+
+`Animated`  
+<img src="https://user-images.githubusercontent.com/91143423/213452693-ca9e450d-f14e-4200-9475-8852d216ed65.gif" height="600">
+
+`Still`  
+<img src="https://user-images.githubusercontent.com/91143423/213452701-ded8d81e-fc96-4e1e-aa01-01f190396a7d.gif" height="600">
+
+After comparing the two I decided I preferred the one where the animation kept going. It gives a nive feel to it and otherwise would stop too abruptly.
+
+
+
