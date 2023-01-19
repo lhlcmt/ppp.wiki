@@ -1,6 +1,15 @@
 # Specifications
 
-In this project I want to use a mix of cell-animation, motion design purely done in after effects and still images. I want the story to still feel like a picturebook but with small animations. I don't want it to feel like it's a video or animation you're watching.
+In this project I want to use a mix of cell-animation, motion design purely done in after effects and still images. I want the story to still feel like a picturebook but with small animations. I don't want it to feel like it's a video or animation you're watching. I made the animation on a 15 frames per second rate as this worked the best for the cell-animations i had created.
+
+## Rotoscoping
+
+I knew about rotoscoping and I had tried it a little before but never to make a finished animation. For this project, also because it made me safe time I decided to put it to use. I took a video of myself as a reference and put this into procreate who separates it into frames automatically. Then I took out every second frame to lower the frame rate and drew over my own hand. This gave the animation a very natural and true to reality look.
+
+(My mom even recognized my hand without seeing the original footage because of the movement :P )
+
+<img src="https://user-images.githubusercontent.com/91143423/213529952-84cbed6a-4e3b-4c77-b38d-fbd1fa63c345.gif" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/213530071-fb9c98f3-7fd7-4cec-bd22-f2fe889e72a5.gif" height="400">
 
 ## Animated or Smooth
 
