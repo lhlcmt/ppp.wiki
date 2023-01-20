@@ -166,6 +166,19 @@ As mentioned earlier the colours of the app change depending on what character y
 <img src="https://user-images.githubusercontent.com/91143423/213186823-69f7f756-2d68-4467-80f2-925bd43156f0.png" width="100%">
 <img src="https://user-images.githubusercontent.com/91143423/213186828-593198d9-ac2d-40d8-85c5-861590adb567.png" width="100%">
 
+## Design choices
+
+While designing the app I tried to make it as easy as possible for a young child to use it. It's not 100% intended for children to use it without parental aid, because for my target audience (2-6 y/o) this is nearly impossible but I wanted to strive towards something as child friendly as possible. The biggest challenge obviously being that a child that young can hardly and in some cases not read.
+
+In the profile tab there's a lot of text, for children who can't read I opted for a sound button here. If clicked a voiceover would play of the character introducing themselves. This also immediately creates a more personal feel, even for the children who can read but still use it.   
+<img src="https://user-images.githubusercontent.com/91143423/213716958-5788c293-2d8e-4d0c-8dad-bfb2f54e5372.png" width="250">
+
+When reading a story there's two options, reading the story yourself or having the story told with a voiceover. In the settings you can switch between these two. I made this as easy as possible to understand by using visual icons so a child understands this without having to read.  
+<img src="https://user-images.githubusercontent.com/91143423/213717523-c1236b40-56a2-4ab6-bc7b-82597df056e7.png" width="250">
+
+If I happen to have time left I plan on making illustrations that fit the story as background of these story blocks. I'd do this so a child can choose based of off the illustration instead of having to read the title. This isn't just for children who can't read but also just to make it more clear what it might be about. (I am aware that this is something that isn't really an "extra" as it's very important as well and not just something to improve the experience. However taking into account how much time I have this is the least important.)  
+<img src="https://user-images.githubusercontent.com/91143423/213718883-5e97c426-88cf-4de1-b853-8b70ff07e735.png" width="250">
+
 # Story
 
 ## Storyline version.1
