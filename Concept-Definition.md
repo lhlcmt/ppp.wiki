@@ -13,6 +13,15 @@ CKG is an umbrella association with different smaller VZW's underneath it (CKG S
 This because bedtime stories are an important part of growing up as a little child, every child has it and it has several benefits.
 
 
+# Mvp
+
+For this project the minimum viable product I want to deliver contains these:
+
+- a finished prototype of the app
+- 7 finished characters with their profiles
+- a full story with illustrations/animations
+- a video demo going trough the app and story
+
 # Characters
 
 ## character designs
