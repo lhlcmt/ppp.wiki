@@ -17,6 +17,10 @@ I knew about rotoscoping and I had tried it a little before but never to make a 
 <img src="https://user-images.githubusercontent.com/91143423/213529952-84cbed6a-4e3b-4c77-b38d-fbd1fa63c345.gif" height="400">
 <img src="https://user-images.githubusercontent.com/91143423/213530071-fb9c98f3-7fd7-4cec-bd22-f2fe889e72a5.gif" height="400">
 
+### Why rotoscoping?
+
+It's an old invention but was a huge step in animation, I decided to use it in my project as it makes the animations a lot more natural. It also saved me time from having to look into how a hand moves which made me work more efficiently. Besides those reasons It also makes the easing easier, in programs like after effects you can adjust easing quickly by moving a few points up and down. When animating frame by frame you have to literally draw the easing into it. When tracing over a video the easing is already there and you just follow the frames of the original footage.
+
 ## Animated or Smooth
 
 When going trough the story animations that don't loop will reoccur. I had to choose between whether I wanted to keep the image still after the animation played or keep the animated kind of feel (looping trough the last few frames to make it seem like its moving still)
