@@ -56,7 +56,3 @@ Detailed planning:
 
 ## Toggl
 
-# Extra if time left
-
-- Work out voiceover for all the character profiles
-- create more animations to add to the story
