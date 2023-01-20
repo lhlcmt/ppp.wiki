@@ -39,8 +39,11 @@ In my storyboard I did my best to create many interesting scenes and points of v
 
 <img src="https://user-images.githubusercontent.com/91143423/213528083-c6512a66-947f-436a-9fe3-6853c26e9a9d.gif" height="400">
 
+### Combination ae+manual
 
+During this project I did a combination of cell-animation together with motion done in after effects. This because for some things it doesn't make sense to do it frame by frame as it would take way too much time. For example in the gif above you see rocks floating and the girls hair moving. The rocks are done in after effects as it's just going up and down, here I just have to draw rocks separately and send them into ae where I animate them. For the hair however as it's more organic and dynamic and doesn't just go side to side but changes in shape and colours so I had to do this frame by frame.
 
+Besides the technical reason of saving time, or looking better when done frame by frame the combination also just looks interesting to me. I personally love combining these two and think it creates an interesting end-result
 
 
 
