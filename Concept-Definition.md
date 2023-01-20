@@ -46,11 +46,11 @@ I aim to have about 7 characters, to represent different groups (to reach inclus
 
 After feedback, the characters are heavily women based. I did this as I prefer drawing women, however more male representation is needed:
 
-* ~~regular woman~~
+* regular woman
 * non-binary
 * regular man
 * black woman
-* ~~younger girl~~
+* younger girl
 * older man
 * man with a visible disability (e.g. an amputee but made cyborg to fit in the theme)
 * if theres still time -> heavier woman
