@@ -55,3 +55,8 @@ Detailed planning:
 <img width="600" src="https://user-images.githubusercontent.com/91143423/212393400-fe8696cb-667f-49ae-b790-5782abf92fd4.png">
 
 ## Toggl
+
+# Extra if time left
+
+- Work out voiceover for all the character profiles
+- create more animations to add to the story
