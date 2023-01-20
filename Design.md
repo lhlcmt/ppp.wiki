@@ -109,7 +109,8 @@ The app itself is simple, as it is intended for children. It will consist of:
 
 The design will be kept simple as each characters already has a design/palette.
 
-## Rough wireframe
+## Wireframe
+### Rough wireframe
 
 The first rough wireframe consists of:
 - loading page
@@ -119,7 +120,7 @@ The first rough wireframe consists of:
 
 <img src="https://user-images.githubusercontent.com/91143423/212336116-c4cf5831-bcc0-4a86-bb45-33655abd1359.png">
 
-## Finished wireframe
+### Finished wireframe
 
 The finished wireframe has a few things added:
 - about me page 
@@ -155,7 +156,6 @@ For the rest the colours of the app are determined by which character you chose.
 
 For the text display I played around a little with different designs. I discovered that I quite liked it when it looked like regular subtitles from a movie or series, but I didn't want it to look exactly like it. To me the perfect mix between these two is the text placed at the bottom like a regular subtitle but the background of the text having a blurry glass effect. (the first one)
 <img src="https://user-images.githubusercontent.com/91143423/213001047-4c7b70d4-0bbd-4837-9b15-436b9721a021.png" width="100%">
-
 
 ## Character pages
 
