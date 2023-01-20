@@ -27,6 +27,7 @@ Personally I doubt it because I realize I did take on a lot of work for myself b
 
 - Work out voiceover for all the character profiles
 - create more animations to add to the story
+- background illustrations for the different stories
 
 # Characters
 
