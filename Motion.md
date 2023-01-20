@@ -1,6 +1,12 @@
 # Specifications
 
-In this project I want to use a mix of cell-animation, motion design purely done in after effects and still images. I want the story to still feel like a picturebook but with small animations. I don't want it to feel like it's a video or animation you're watching. I made the animation on a 15 frames per second rate as this worked the best for the cell-animations i had created.
+In this project I want to use a mix of cell-animation, motion design purely done in after effects and still images. I want the story to still feel like a picturebook but with small animations. I don't want it to feel like it's a video or animation you're watching. 
+
+`technicalities`
+- I plan on making the animation on a 15 frames per second rate as this works the best for the cell-animations I'm creating.
+- I'm exporting from procreate on ipad to after effects on macbook so I have to make sure all the illustrations are done on 300dpi to keep the quality. (the same is done for the character illustrations)
+- I made the illustrations twice the size of the video i'm going to use, this because procreate is all pixels and I want the image to be as high quality as possible.
+- Because I'm using a lot of different layers and illustrations I'm going to organise all my folders per frame to keep it as tidy as possible.
 
 ## Rotoscoping
 
