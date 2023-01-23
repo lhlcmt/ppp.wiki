@@ -16,6 +16,9 @@ I knew about rotoscoping and I had tried it a little before but never to make a 
 
 <img src="https://user-images.githubusercontent.com/91143423/213529952-84cbed6a-4e3b-4c77-b38d-fbd1fa63c345.gif" height="400">
 <img src="https://user-images.githubusercontent.com/91143423/213530071-fb9c98f3-7fd7-4cec-bd22-f2fe889e72a5.gif" height="400">
+  
+<img src="https://user-images.githubusercontent.com/91143423/214154455-978a0eef-d1b0-47bc-915b-213f9081cf1f.gif" height="400">
+<img src="https://user-images.githubusercontent.com/91143423/214154466-6ad050d5-ccde-4cb5-b084-edc02161c950.png" height="400">
 
 ### Why rotoscoping?
 
