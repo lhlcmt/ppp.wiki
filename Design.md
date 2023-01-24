@@ -36,6 +36,9 @@ Each Character has their own colour palette:
 
 I went with floaty poses as the theme of the stories and app will be space/magic/ethereal so they're floating in space. For the clothes I went with light flowy clothes overal. See-trough fabric pieces, ruffles, small details and jewelry. Overal more magical - wizard like things. Not usual day to day clothing.
 
+### Clothing - body type choice
+While working on it I got feedback on my designs which where mainly that it was very feminine and that the characters were all skinny. While I am aware of this I didn't change or look into this again much because It would take too much time. I also started this project with some children shows in mind that I took as very early inspiration. These are shows like Winx or Monster High, the characters in these are also all tall, skinny and have clothing that happens to show a lot of the body.
+
 `Quinny - regular female`
 final sketch of quinny :  
 <img src="https://user-images.githubusercontent.com/91143423/211602474-e6edba15-2040-4bf7-84ae-52ca62afff6b.PNG" height="400">
