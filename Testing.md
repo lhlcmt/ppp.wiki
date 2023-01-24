@@ -42,7 +42,13 @@ Before making my whole storyboard I wanted to see if the story was short enough 
 
 ## Plan
 
+I plan on letting a few adults read the story, for the flow of the story and writing mistakes. Any other feedback they had was ofcourse also welcome. Other than that I'm going to test with a few children and see if they're able to keep their attention on the story and if they understood it.
 
 ## Testing
 
-## Notes
+Adults (did not keep track of who said what)
+- typos
+- some words didn't fit well
+- flow of story sits right
+
+## Conclusion
