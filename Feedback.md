@@ -36,7 +36,9 @@
 * change app (and story) language to dutch
 
 # 23/01 feedback class
-* character are all very skinny
+* characters are all very skinny
+
+During this class I also gave feedback to others projects if I found anything. My main comments were about small details.
 
 # 24/01 coach meeting 3
 ## given feedback
@@ -45,3 +47,7 @@
 
 ## response
 * will look into changing the button placement/change the icon
+
+# Feedback peers
+
+During this project I regularly asked some friends/classmates what they thought of something. If I was unsure of something or couldn't decide I asked their opinion or how they would tackle the problem. Not only did I ask but I also tried to give feedback when they needed it. Every now and then they would send something and ask what I thought about it. I did my best to give them feedback that they could work it and that they could still do without losing too much time.
