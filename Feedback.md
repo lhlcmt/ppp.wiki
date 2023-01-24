@@ -34,3 +34,14 @@
    - will check for remius as well
 * adapt settings in story page to make it easier to use for non-reading children
 * change app (and story) language to dutch
+
+# 23/01 feedback class
+* character are all very skinny
+
+# 24/01 coach meeting 3
+## given feedback
+* prioritising is good
+* placement of character profile button might be odd (might be confused with an account profile button)
+
+## response
+* will look into changing the button placement/change the icon
