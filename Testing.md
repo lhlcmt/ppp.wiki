@@ -51,7 +51,7 @@ Adults (did not keep track of who said what)
 - some words didn't fit well
 - flow of story sits right
 
-Children
+Children (Manon - 3y/o, Bonny - 4y/o, Babette - 12y/o)
 - kept their attention during the whole story
 - want to have the finished version
 - they were fond of the drawings and the story itself
