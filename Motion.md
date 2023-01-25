@@ -48,6 +48,19 @@ During this project I did a combination of cell-animation together with motion d
 
 Besides the technical reason of saving time, or looking better when done frame by frame the combination also just looks interesting to me. I personally love combining these two and think it creates an interesting end-result
 
+# Sound
+
+ For the music in the background I wanted something spacey feeling, but not too busy as it should not distract from the story that is happening/being told. I might also look into using multiple to fit with the atmosphere of the story, like a more sad sounding tune for sad moments and vice versa.
+
+I got these when first exploring some sounds:
+
+https://stock.adobe.com/be_nl/search/audio?k=547308007  -> for a scene where quinny grabs the star the first time  
+https://stock.adobe.com/be_nl/search/audio?k=452594352  
+https://stock.adobe.com/be_nl/search/audio?k=383258328  
+https://stock.adobe.com/be_nl/search/audio?k=383258328  -> might be a bit too busy  
+https://stock.adobe.com/be_nl/search/audio?k=383258328  -> is a bit too meditation like  
+https://stock.adobe.com/be_nl/search/audio?k=533372830  -> really like the audio, but it has a loud heartbeat that i find overpowering
+
 
 
 
