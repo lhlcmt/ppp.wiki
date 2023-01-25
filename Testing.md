@@ -51,4 +51,14 @@ Adults (did not keep track of who said what)
 - some words didn't fit well
 - flow of story sits right
 
+Children
+- kept their attention during the whole story
+- want to have the finished version
+- they were fond of the drawings and the story itself
+- showed interest
+
 ## Conclusion
+
+- the response is positive, especially from the children
+- the flow of the story sits right
+- a few typos have to be corrected
