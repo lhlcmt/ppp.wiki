@@ -61,7 +61,7 @@ If the child has a guardian, the guardian would be able to speak the story in.
 
 ## Why bedtime stories are important
 
-[top 10 benefits of reading bedtime stories for kids](https://www.orchidsinternationalschool.com/blog/child-learning/bedtime-stories-for-kids/#:~:text=Bedtime%20stories%20can%20help%20kids,and%20other%20essential%20life%20lessons.)
+1. [top 10 benefits of reading bedtime stories for kids](https://www.orchidsinternationalschool.com/blog/child-learning/bedtime-stories-for-kids/#:~:text=Bedtime%20stories%20can%20help%20kids,and%20other%20essential%20life%20lessons.)
 * helps them relax
 * helps them develop bonds (if guardian would record the story)
 * improves their imagination
@@ -137,15 +137,21 @@ Criteria:
 
 ## Inspiration
 
-- https://www.storyberries.com/bedtime-story-bumbly-wumblys-sunshine-by-phoebe-coghlan/  
+2.  https://www.storyberries.com/bedtime-story-bumbly-wumblys-sunshine-by-phoebe-coghlan/  
    - learns about how you should share your optimism  
-- https://www.storyberries.com/bedtime-stories-my-friend-funny-by-jade-maitre-short-stories-for-kids-about-kindness-to-animals/  
+3.  https://www.storyberries.com/bedtime-stories-my-friend-funny-by-jade-maitre-short-stories-for-kids-about-kindness-to-animals/  
    - learns how you should be kind to animals and leave them alone  
-- https://www.storyberries.com/bedtime-stories-sniffles-free-books-for-kids-online/  
+4.  https://www.storyberries.com/bedtime-stories-sniffles-free-books-for-kids-online/  
    - learns about how you should stay home when you're sick  
-- https://www.storyberries.com/bedtime-stories-tigers-delicious-treats-short-stories-for-kids/  
+5.  https://www.storyberries.com/bedtime-stories-tigers-delicious-treats-short-stories-for-kids/  
    - teaches about communication
-- https://www.storyberries.com/bedtime-stories-frogs-starry-wish-short-stories-for-kids/
+6.  https://www.storyberries.com/bedtime-stories-frogs-starry-wish-short-stories-for-kids/
    - teaches about not losing motivation
 
-
+# References
+1. Top 10 Benefits of Reading Bedtime Stories For Kids - ORCHIDS. (n.d.). Www.orchidsinternationalschool.com. Retrieved January 4, 2023, from https://www.orchidsinternationalschool.com/blog/child-learning/bedtime-stories-for-kids/#:~:text=Bedtime%20stories%20can%20help%20kids
+2. Bumbly Wumbly’s Sunshine | Stories for Kids | Bedtime Stories. (n.d.). Retrieved January 14, 2023, from https://www.storyberries.com/bedtime-story-bumbly-wumblys-sunshine-by-phoebe-coghlan/
+3. My Friend, Funny | Bedtime Stories. (n.d.). Retrieved January 14, 2023, from https://www.storyberries.com/bedtime-stories-my-friend-funny-by-jade-maitre-short-stories-for-kids-about-kindness-to-animals/
+4. Sniffles | Free Books for Kids | Short Bedtime Stories. (n.d.). Retrieved January 14, 2023, from https://www.storyberries.com/bedtime-stories-sniffles-free-books-for-kids-online/
+5. Tiger’s Delicious Treats | Free Kids Books | Bedtime Stories. (n.d.). Retrieved January 14, 2023, from https://www.storyberries.com/bedtime-stories-tigers-delicious-treats-short-stories-for-kids/
+6. Frog’s Starry Wish | Free Kids Books | Bedtime Stories. (n.d.). Retrieved January 14, 2023, from https://www.storyberries.com/bedtime-stories-frogs-starry-wish-short-stories-for-kids/
