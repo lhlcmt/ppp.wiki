@@ -4,7 +4,7 @@
 
 A bedtime story app for children aged 2-6 years old, containing about 7 characters with their own stories. Acting like an app with different series of books, each characters has their line of stories. When starting a story a voiceover plays with text, the story itself contains micro animations. Each character has their own style, personality, colour palette etc. All stories are space, magic related.
 
-`Chosen VZW: CKG`
+`Chosen VZW: CKG`  
 https://www.ckg.be/  
 CKG: Centrum voor kinderzorg en gezinsondersteuning.
 
@@ -77,3 +77,6 @@ Final Decision:
 The Stardust Club
 -> It's easy, hard to mispronounce and fits the theme of the app
 -> It gives the feeling that the characters form a group together and that the child is part of it
+
+# References
+1. Home. Home - CKG.be. (n.d.). Retrieved January 6, 2023, from https://www.ckg.be/ 
