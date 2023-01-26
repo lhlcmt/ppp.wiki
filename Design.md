@@ -20,7 +20,8 @@
 <img width="600" src="https://user-images.githubusercontent.com/91143423/202905528-8b88f28b-5086-4b3a-8c2e-9093df969c6d.png">
 
 **nr.3 FINAL PICK**  
-`galaxy - pastels - stardust`  
+`galaxy - pastels - stardust`   
+https://www.pinterest.com/chrrglss/pp3/   
 <img width="600" src="https://user-images.githubusercontent.com/91143423/202906911-90c766af-13db-46f8-a2ca-f943b0e10119.png">
 
 # Character designs
