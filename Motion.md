@@ -54,13 +54,19 @@ Besides the technical reason of saving time, or looking better when done frame b
 
 I got these when first exploring some sounds:
 
-https://stock.adobe.com/be_nl/search/audio?k=547308007  -> for a scene where quinny grabs the star the first time  
-https://stock.adobe.com/be_nl/search/audio?k=452594352  
-https://stock.adobe.com/be_nl/search/audio?k=383258328  
-https://stock.adobe.com/be_nl/search/audio?k=383258328  -> might be a bit too busy  
-https://stock.adobe.com/be_nl/search/audio?k=383258328  -> is a bit too meditation like  
-https://stock.adobe.com/be_nl/search/audio?k=533372830  -> really like the audio, but it has a loud heartbeat that i find overpowering
+1. https://stock.adobe.com/be_nl/search/audio?k=547308007  -> for a scene where quinny grabs the star the first time    
+2. https://stock.adobe.com/be_nl/search/audio?k=452594352    
+3. https://stock.adobe.com/be_nl/search/audio?k=383258328    
+4. https://stock.adobe.com/be_nl/search/audio?k=383258328  -> might be a bit too busy    
+5. https://stock.adobe.com/be_nl/search/audio?k=383258328  -> is a bit too meditation like   
+6. https://stock.adobe.com/be_nl/search/audio?k=533372830  -> really like the audio, but it has a loud heartbeat that i find overpowering  
 
-
+# References
+1. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=547308007  
+2. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=452594352  
+3. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
+4. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
+5. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
+6. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=533372830  
 
 
