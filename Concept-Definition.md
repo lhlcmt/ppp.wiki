@@ -7,6 +7,7 @@ A bedtime story app for children aged 2-6 years old, containing about 7 characte
 `Chosen VZW: CKG`  
 
 1. https://www.ckg.be/  
+
 CKG: Centrum voor kinderzorg en gezinsondersteuning.
 
 CKG is an umbrella association with different smaller VZW's underneath it (CKG Sint-clara, CKG Don Bosco, Sloeberhof). Some of these offer long-term stay for children who can't live with their parents for certain reasons. The bedtime stories would be for the youngest that stay with these organisations.
