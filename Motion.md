@@ -24,6 +24,21 @@ I knew about rotoscoping and I had tried it a little before but never to make a 
 
 It's an old invention but was a huge step in animation, I decided to use it in my project as it makes the animations a lot more natural. It also saved me time from having to look into how a hand moves which made me work more efficiently. Besides those reasons It also makes the easing easier, in programs like after effects you can adjust easing quickly by moving a few points up and down. When animating frame by frame you have to literally draw the easing into it. When tracing over a video the easing is already there and you just follow the frames of the original footage.
 
+### Inspiration/learnings
+
+While animating I looked at a few videos about rotoscoping to get to know more about it. I learned new things about the history of it but also how people do it and the different ways to do it.
+
+1. https://www.youtube.com/watch?v=IS1hCSsmH1E&t=16s   
+   - teaches about the history of it and shows how it was a very inovative thing in animation.  
+2. https://www.youtube.com/watch?v=0VT3ODb8vsA&t=41s  
+   - teaches about how to rotoscope in ae, however I will not be using this as it's not the kind of rotoscoping I'm aiming to use  
+3. https://www.youtube.com/watch?v=OBE6_JT4H9w  
+
+Inspiration:
+4. https://www.youtube.com/watch?v=z9X8gznHvs8  
+5. https://www.behance.net/gallery/161095301/PUMA-ANIMATION?tracking_source=search_projects%7Crotoscope+animation  
+6. https://www.behance.net/gallery/108894659/Animation-%282015-2020%29?tracking_source=search_projects%7Crotoscope+animation  
+
 ## Animated or Smooth
 
 When going trough the story animations that don't loop will reoccur. I had to choose between whether I wanted to keep the image still after the animation played or keep the animated kind of feel (looping trough the last few frames to make it seem like its moving still)
@@ -54,19 +69,27 @@ Besides the technical reason of saving time, or looking better when done frame b
 
 I got these when first exploring some sounds:
 
-1. https://stock.adobe.com/be_nl/search/audio?k=547308007  -> for a scene where quinny grabs the star the first time    
-2. https://stock.adobe.com/be_nl/search/audio?k=452594352    
-3. https://stock.adobe.com/be_nl/search/audio?k=383258328    
-4. https://stock.adobe.com/be_nl/search/audio?k=383258328  -> might be a bit too busy    
-5. https://stock.adobe.com/be_nl/search/audio?k=383258328  -> is a bit too meditation like   
-6. https://stock.adobe.com/be_nl/search/audio?k=533372830  -> really like the audio, but it has a loud heartbeat that i find overpowering  
+7. https://stock.adobe.com/be_nl/search/audio?k=547308007  -> for a scene where quinny grabs the star the first time    
+8. https://stock.adobe.com/be_nl/search/audio?k=452594352    
+9. https://stock.adobe.com/be_nl/search/audio?k=383258328    
+10. https://stock.adobe.com/be_nl/search/audio?k=383258328  -> might be a bit too busy    
+11. https://stock.adobe.com/be_nl/search/audio?k=383258328  -> is a bit too meditation like   
+12. https://stock.adobe.com/be_nl/search/audio?k=533372830  -> really like the audio, but it has a loud heartbeat that i find overpowering  
 
 # References
-1. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=547308007  
-2. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=452594352  
-3. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
-4. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
-5. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
-6. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=533372830  
+1. The trick that made animation realistic. (n.d.). Www.youtube.com. Retrieved January 17, 2023, from https://www.youtube.com/watch?v=IS1hCSsmH1E&t=16s  
+2. Rotoscoping For Beginners in After Effects | Motion Graphics Tutorials. (n.d.). Www.youtube.com. Retrieved January 17, 2023, from https://www.youtube.com/watch?v=0VT3ODb8vsA&t=41s  
+3. How to TURN ANY VIDEO INTO ANIMATION on your iPad — PROCREATE Tutorial (w/ der Chef). (n.d.). Www.youtube.com. Retrieved April 17, 2021, from https://www.youtube.com/watch?v=OBE6_JT4H9w  
+4. Rotoscoping Animation. (n.d.). Www.youtube.com. Retrieved January 17, 2023, from https://www.youtube.com/watch?v=z9X8gznHvs8  
+5. Behance. (n.d.). Www.behance.net. Retrieved January 17, 2023, from https://www.behance.net/gallery/161095301/PUMA-ANIMATION?tracking_source=search_projects%7Crotoscope+animation  
+6. Behance. (n.d.). Www.behance.net. Retrieved January 17, 2023, from https://www.behance.net/gallery/108894659/Animation-%282015-2020%29?tracking_source=search_projects%7Crotoscope+animation  
+‌
+
+7. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=547308007  
+8. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=452594352  
+9. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
+10. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
+11. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
+12. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=533372830  
 
 
