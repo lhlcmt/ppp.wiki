@@ -76,6 +76,12 @@ I got these when first exploring some sounds:
 11. https://stock.adobe.com/be_nl/search/audio?k=383258328  -> is a bit too meditation like   
 12. https://stock.adobe.com/be_nl/search/audio?k=533372830  -> really like the audio, but it has a loud heartbeat that i find overpowering  
 
+# glassmorphism
+
+The text that appears each frame needed a background to stay readable, I didn't like the idea of just plain coloured boxes so I decided to use glassmorphism. It makes the text legible without being just a solid colour.
+
+13. https://www.youtube.com/watch?v=T8gs5hy49nA  ->  I used this video as a tutorial on what effects to use
+
 # References
 1. The trick that made animation realistic. (n.d.). Www.youtube.com. Retrieved January 17, 2023, from https://www.youtube.com/watch?v=IS1hCSsmH1E&t=16s  
 2. Rotoscoping For Beginners in After Effects | Motion Graphics Tutorials. (n.d.). Www.youtube.com. Retrieved January 17, 2023, from https://www.youtube.com/watch?v=0VT3ODb8vsA&t=41s  
@@ -91,5 +97,7 @@ I got these when first exploring some sounds:
 10. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
 11. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=383258328  
 12. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=533372830  
+
+13. Dope Motions. (2020). Glassmorphism Effect in After Effects - After Effects Tutorial. In YouTube. https://www.youtube.com/watch?v=T8gs5hy49nA
 
 
