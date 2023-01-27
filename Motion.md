@@ -34,7 +34,7 @@ While animating I looked at a few videos about rotoscoping to get to know more a
    - teaches about how to rotoscope in ae, however I will not be using this as it's not the kind of rotoscoping I'm aiming to use  
 3. https://www.youtube.com/watch?v=OBE6_JT4H9w  
 
-Inspiration:
+`Inspiration:  `
 4. https://www.youtube.com/watch?v=z9X8gznHvs8  
 5. https://www.behance.net/gallery/161095301/PUMA-ANIMATION?tracking_source=search_projects%7Crotoscope+animation  
 6. https://www.behance.net/gallery/108894659/Animation-%282015-2020%29?tracking_source=search_projects%7Crotoscope+animation  
