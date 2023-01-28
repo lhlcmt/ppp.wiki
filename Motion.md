@@ -76,7 +76,15 @@ I got these when first exploring some sounds:
 11. https://stock.adobe.com/be_nl/search/audio?k=383258328  -> is a bit too meditation like   
 12. https://stock.adobe.com/be_nl/search/audio?k=533372830  -> really like the audio, but it has a loud heartbeat that i find overpowering  
 
-# glassmorphism
+# Voiceovers
+
+I needed three voices for the story: a narrator, Quinny and Remius. I did Quinny myself but pitched the voice a bit for two reasons. First reason being that I thought it fitted her better and secondly (a personal reason) I really dislike hearing my own exact voice in a project. For Remius I asked a friend to voice it, he tried to make and older sounding voice and I pitched it down a bit. 
+
+For the most important voice; the narrator, I wanted a motherly, warm voice. One children could bond with and feel at easy with while listening. My mother spoke the voice for this, I found it to fit perfectly as she's very good at telling stories and she has a motherly voice. 
+
+Before doing the final voiceovers I used my own voice to do a test voiceover for everything to see if it fit better, this helped a lot to see if the story sounded fluid enough. This also made me realise my mother is a lot better as the narrator as she speaks a lot slower.
+
+# Glassmorphism
 
 The text that appears each frame needed a background to stay readable, I didn't like the idea of just plain coloured boxes so I decided to use glassmorphism. It makes the text legible without being just a solid colour.
 
