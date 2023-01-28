@@ -62,3 +62,27 @@ Children (Manon - 3y/o, Bonny - 4y/o, Babette - 12y/o)
 - the response is positive, especially from the children
 - the flow of the story sits right
 - a few typos have to be corrected
+
+# Buttons testing
+
+## Plan
+In my design I made a few choices for the buttons that would help out children who cannot read yet to use the app. I added a button where If you click on it the character would introduce themselves instead of having to read. In the settings for the story The child can also choose to narrate the story or read it themselves. For this I used big icons to represent the reading modes. 
+
+To be sure these were clear I asked a few friends what they thought these buttons would do without telling them or showing them the label text.
+
+## Testing
+<img width="500" src="https://user-images.githubusercontent.com/91143423/215263896-2f8bb797-b566-4c9b-8379-15514c0b3a85.png">  
+<img width="500" src="https://user-images.githubusercontent.com/91143423/215265439-eb754959-d1ab-4f9e-ae11-78dbd239ab56.png">
+
+Gertjan:  
+<img width="600" src="https://user-images.githubusercontent.com/91143423/215264342-1409e24c-d3a8-4344-841a-061c5ba71971.png">
+<img width="600" src="https://user-images.githubusercontent.com/91143423/215265463-d2a87081-6fa6-4da0-806a-e8a3353ae36a.png">
+
+Loeka:
+<img width="600" src="https://user-images.githubusercontent.com/91143423/215276494-6c1d928a-3c59-43f6-804d-163e74842671.png">
+
+## Conclusion
+
+- the switch button is clear
+- the profile audio button might be a bit unclear but should be enough
+   - just try out and see
