@@ -183,6 +183,11 @@ When reading a story there's two options, reading the story yourself or having t
 If I happen to have time left I plan on making illustrations that fit the story as background of these story blocks. I'd do this so a child can choose based of off the illustration instead of having to read the title. This isn't just for children who can't read but also just to make it more clear what it might be about. (I am aware that this is something that isn't really an "extra" as it's very important as well and not just something to improve the experience. However taking into account how much time I have this is the least important.)  
 <img src="https://user-images.githubusercontent.com/91143423/213718883-5e97c426-88cf-4de1-b853-8b70ff07e735.png" width="250">
 
+Later on I also added labels/icons to these buttons, as I realised with just a icon or just the text they might not be clear enough.  
+<img src="https://user-images.githubusercontent.com/91143423/215356869-9ed9a96f-ddfd-4fed-98b0-eeaa6f83a16b.png" width="150">
+<img src="https://user-images.githubusercontent.com/91143423/215356871-0144941f-4ba4-4124-a8b0-1781b2392758.png" width="150">
+<img src="https://user-images.githubusercontent.com/91143423/215356872-979cd2bf-7a9a-4a87-a8c9-6f4afceaf4d6.png" width="150">
+
 # Story
 
 ## Storyline version.1
