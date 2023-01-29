@@ -49,7 +49,7 @@ When going trough the story animations that don't loop will reoccur. I had to ch
 `Still`  
 <img src="https://user-images.githubusercontent.com/91143423/213452701-ded8d81e-fc96-4e1e-aa01-01f190396a7d.gif" height="400">
 
-After comparing the two I decided I preferred the one where the animation kept going. It gives a nive feel to it and otherwise would stop too abruptly.
+After comparing the two I decided I preferred the one where the animation stopped. It felt more relaxed and I also stop the animations in other frames. (In the other frames I preferred the still one as it just fitted better)
 
 ## Creating depth
 
