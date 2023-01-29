@@ -75,11 +75,11 @@ To be sure these were clear I asked a few friends what they thought these button
 <img width="500" src="https://user-images.githubusercontent.com/91143423/215265439-eb754959-d1ab-4f9e-ae11-78dbd239ab56.png">
 
 Gertjan:  
-<img width="600" src="https://user-images.githubusercontent.com/91143423/215264342-1409e24c-d3a8-4344-841a-061c5ba71971.png">
-<img width="600" src="https://user-images.githubusercontent.com/91143423/215265463-d2a87081-6fa6-4da0-806a-e8a3353ae36a.png">
+<img width="400" src="https://user-images.githubusercontent.com/91143423/215264342-1409e24c-d3a8-4344-841a-061c5ba71971.png">
+<img width="400" src="https://user-images.githubusercontent.com/91143423/215265463-d2a87081-6fa6-4da0-806a-e8a3353ae36a.png">
 
-Loeka:
-<img width="600" src="https://user-images.githubusercontent.com/91143423/215276494-6c1d928a-3c59-43f6-804d-163e74842671.png">
+Loeka:  
+<img width="400" src="https://user-images.githubusercontent.com/91143423/215276494-6c1d928a-3c59-43f6-804d-163e74842671.png">
 
 ## Conclusion
 
