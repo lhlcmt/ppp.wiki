@@ -90,6 +90,19 @@ The text that appears each frame needed a background to stay readable, I didn't 
 
 13. https://www.youtube.com/watch?v=T8gs5hy49nA  ->  I used this video as a tutorial on what effects to use
 
+# Demovideo
+
+As the app is just a prototype and I can't prototype everything the way I'd want it to look I needed a demovideo. I wanted to show how it would work, what kind of transitions there would be and what sound effects there would be.
+
+What is shown:
+- the app on a ipad/tablet screen being opened
+- the intro animation/loading screen playing with sound
+- switching between two characters quickly to show what sound effects and transitions
+- going to the profile page of a character and playing their voice text
+- going to the story page and going up and down quick to show theres more stories
+- playing the first story
+
+
 # References
 1. The trick that made animation realistic. (n.d.). Www.youtube.com. Retrieved January 17, 2023, from https://www.youtube.com/watch?v=IS1hCSsmH1E&t=16s  
 2. Rotoscoping For Beginners in After Effects | Motion Graphics Tutorials. (n.d.). Www.youtube.com. Retrieved January 17, 2023, from https://www.youtube.com/watch?v=0VT3ODb8vsA&t=41s  
@@ -107,5 +120,3 @@ The text that appears each frame needed a background to stay readable, I didn't 
 12. Stockfoto’s, royaltyvrije afbeeldingen, illustraties, vectoren en video’s. (n.d.). Adobe Stock. Retrieved January 24, 2023, from https://stock.adobe.com/be_nl/search/audio?k=533372830  
 
 13. Dope Motions. (2020). Glassmorphism Effect in After Effects - After Effects Tutorial. In YouTube. https://www.youtube.com/watch?v=T8gs5hy49nA
-
-
