@@ -93,6 +93,8 @@ I purposely didn't go for "manly" or "girly" colours for certain characters and 
 
 ## Final Character Renders
 
+The character design for Lynn got changed completely as i really didnt like the first one with the dress.
+
 <img src="https://user-images.githubusercontent.com/91143423/212663652-7ecfff67-5131-40f3-9e67-6703105c2d2c.png" height="500">
 <img src="https://user-images.githubusercontent.com/91143423/212663693-d2ad1f13-a76d-4e27-9ea4-433e3c3c792e.png" height="500">
 <img src="https://user-images.githubusercontent.com/91143423/212663697-50c0e95f-ec9f-445e-ae84-88d6b63024d0.png" height="500">
@@ -100,6 +102,24 @@ I purposely didn't go for "manly" or "girly" colours for certain characters and 
 <img src="https://user-images.githubusercontent.com/91143423/212663738-c169d350-88c1-4e73-ab0b-afa49004b87d.PNG" height="500">
 <img src="https://user-images.githubusercontent.com/91143423/212663752-b4178794-5c43-4989-b347-cb378f7f0cbf.png" height="500">
 <img src="https://user-images.githubusercontent.com/91143423/212663790-e3960aaf-c6ae-4862-963c-912fa8aea078.png" height="500">
+
+## Iterations
+
+After feedback I learned Byron was - even for my chosen feminine style - too feminine. I made the neck thicker and the waist slightly less defined.
+
+<img width="110" src="https://user-images.githubusercontent.com/91143423/215600833-02fb2422-01c2-4ff4-9038-d4184c1d334b.png">
+<img width="110" src="https://user-images.githubusercontent.com/91143423/215600883-38653a3d-c30c-422c-8fe6-524ca63eb5b0.png">  
+  
+<img width="110" src="https://user-images.githubusercontent.com/91143423/215600982-6b260190-aff7-47d3-8a50-66857576d2f9.png">
+<img width="110" src="https://user-images.githubusercontent.com/91143423/215600994-61186fdd-5bae-4e73-8b93-9a35975aedfa.png">
+
+After testing my characters I also learned that Xyler, my non-binary character was too feminine and that they felt more human compared to the other characters. I got rid of their frilly socks and gave them special looking jewellery.
+
+<img width="110" src="https://user-images.githubusercontent.com/91143423/215601557-64f009fd-a40d-424e-b391-f9132624689f.png">
+<img width="110" src="https://user-images.githubusercontent.com/91143423/215601579-0d06e26c-bbaa-44a9-8aa6-615eed7085de.png">  
+  
+<img width="110" src="https://user-images.githubusercontent.com/91143423/215601628-8e73c5b7-ff34-4fbb-bfec-0be097c7ea24.png">
+<img width="110" src="https://user-images.githubusercontent.com/91143423/215601669-daf39c04-a2ee-4e90-85a5-f87925e7a154.png">
 
 # App design
 
