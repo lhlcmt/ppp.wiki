@@ -12,5 +12,5 @@ The story can either be narrated or be read by the child themselves. The story i
 `Demovideo:`  
 https://user-images.githubusercontent.com/91143423/215602562-190cd618-3d71-4873-8829-67519c4999ed.mp4
 
-`App Prototype`
+`App Prototype:`  
 https://xd.adobe.com/view/0f743b94-4534-4aeb-9911-7ddd16112bc8-5a27/?fullscreen&hints=off
