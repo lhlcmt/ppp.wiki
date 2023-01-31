@@ -14,6 +14,20 @@ CKG is an umbrella association with different smaller VZW's underneath it (CKG S
 
 This because bedtime stories are an important part of growing up as a little child, every child has it and it has several benefits.
 
+# Core Project Statement
+
+## Before starting
+How can I further delve deeper into detailed cell-animation and integrate them in storytelling as micro-animations. How can I use small cell-animations to make a visual story more interesting without taking away the attention too much.
+
+## While working
+How can I further delve deeper into storytelling for children using illustrations with small animations to support the story. How can I make an app as toddler-friendly as possible to use, with small details and sound effects to engage the child more into the app.
+
+## Achieved?
+
+I definitely think I succeeded in completing my core project statement. I feel like I successfully made an app suited for children with fitting  illustrations that contain small animations. I learned and improved more during this so I definitely was able to delve deeper into this and learn new things.
+
+Besides that making an app for toddlers was something new but I feel like I did a good job in thinking about what a child would need to use it smoothly. Especially keeping in mind that my target audience might not be able to read or be bad at reading. Personally I'm also happy witht the sound effects I integrated into the app (check out in the demo) which I feel like would make a small child pretty excited.
+
 # Mvp
 
 For this project the minimum viable product I want to deliver contains these:
