@@ -64,6 +64,14 @@ After the coach meeting I was unsure what to do with the profile button, I asked
 ## given feedback
 <img width="400" src="https://user-images.githubusercontent.com/91143423/215046986-3a96ef01-1a42-4f7d-9c2d-4e3f4eb75e02.png">
 
+# 31/01 practice presentation
+## given feedback
+
+- mention name again in ending slide
+- make sure images look good and show well what's going on
+- minor mistake in the story text
+- show sneak peak of the app earlier on
+
 # Feedback peers
 
 During this project I regularly asked some friends/classmates what they thought of something. If I was unsure of something or couldn't decide I asked their opinion or how they would tackle the problem. Not only did I ask but I also tried to give feedback when they needed it. Every now and then they would send something and ask what I thought about it. I did my best to give them feedback that they could work it and that they could still do without losing too much time.
