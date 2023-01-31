@@ -148,6 +148,63 @@ Criteria:
 6.  https://www.storyberries.com/bedtime-stories-frogs-starry-wish-short-stories-for-kids/
    - teaches about not losing motivation
 
+# Jury presentation
+
+What to talk about:
+- explain client
+- core project statement
+- process + design choices
+- demovideo
+- personal learnings
+
+## Slides:
+
+`introduce + research`
+- Introduction
+- Statement about importance bedtime stories
+   - to create interest in the topic, gather attention
+- explain why bedtime stories are important
+   - convince the viewer
+- question related to the first topic (about if all children get bedtime stories)
+   - answer the question myself with a no
+- link question to the vzw, explain the vzw
+- explain how the vzw is linked to my project + target audience
+- question what i'll make
+   - further create interest into what i'm doing for this project
+- show research done
+   - shows how what i've made doesn't exist already
+- state what i'll make + core project statement
+- further elaborate on what i want to create + create sneak peak into the final product
+- specifically state what i've made
+
+`design process`
+- specify what style i went with
+- mention inspiration source for character design
+- two style options comparison + show what i went with
+   - back it up with why i went with the manga/anime one
+   - mention testing with children
+- show all characters together
+   - talk about how they're diverse
+   - show stages of the illustrations
+- talk about iterations done after feedback
+- mention choices in app design + show different screens
+- put focus on design choices made specifically for children
+- explain what i needed for the storyline
+   - mention this was after research
+- talk about animated illustrations
+   - bring up the different techniques used
+
+`demovideo`
+let audience watch the demo and see the way things move, sound effects and how the story goes
+
+`afterwards`
+- talk about what the future view is for the app
+- personal learnings during this project
+   - skill based learnings
+   - time management learning
+
+`thank you`
+
 # References
 1. Top 10 Benefits of Reading Bedtime Stories For Kids - ORCHIDS. (n.d.). Www.orchidsinternationalschool.com. Retrieved January 4, 2023, from https://www.orchidsinternationalschool.com/blog/child-learning/bedtime-stories-for-kids/#:~:text=Bedtime%20stories%20can%20help%20kids
 2. Bumbly Wumbly’s Sunshine | Stories for Kids | Bedtime Stories. (n.d.). Retrieved January 14, 2023, from https://www.storyberries.com/bedtime-story-bumbly-wumblys-sunshine-by-phoebe-coghlan/
