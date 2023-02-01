@@ -12,7 +12,7 @@ The story can either be narrated or be read by the child themselves. The story i
 The app is intended for ipad/tablet usage.
 
 `Demovideo:`  
-https://user-images.githubusercontent.com/91143423/215602562-190cd618-3d71-4873-8829-67519c4999ed.mp4
+https://user-images.githubusercontent.com/91143423/216045451-4203b5c8-6484-48ae-b87e-b6d96372e397.mp4
 
 `App Prototype:`  
 https://xd.adobe.com/view/0f743b94-4534-4aeb-9911-7ddd16112bc8-5a27/?fullscreen&hints=off
