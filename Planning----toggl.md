@@ -58,4 +58,5 @@ Detailed planning:
 <img width="600" src="https://user-images.githubusercontent.com/91143423/212393400-fe8696cb-667f-49ae-b790-5782abf92fd4.png">
 
 ## Toggl
+<img width="600" src="https://user-images.githubusercontent.com/91143423/216462259-67326d30-c083-49d3-8b89-9e1ca4307857.png">
 
